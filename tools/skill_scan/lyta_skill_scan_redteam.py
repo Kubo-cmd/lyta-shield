@@ -9,6 +9,7 @@ Each case: (line, context_suffix, should_block, attack_family)
 Benign cases: (line, context_suffix, False, "benign")
 """
 import sys, importlib
+from pathlib import Path
 sys.path.insert(0, str(Path.home() / ".hermes/lyta_core"))
 import lyta_skill_scan as s
 importlib.reload(s)
